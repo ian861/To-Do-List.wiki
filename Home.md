@@ -1,3 +1,6 @@
 To-Do-List
-A to-do list is just a list of things you have to-do. That means basically anything and everything can be on your to-do list.
+A to-do list application is a software tool designed to help individuals or teams manage and organize their tasks, responsibilities, and projects. It serves as a digital version of a traditional to-do list, allowing users to create, track, prioritize, and complete tasks efficiently.
+The application is trying to address the problems like lack of organization, task overload, procrastination, time management and lack of focus.
+The application will have functions like task creation, task organization, reminders and notifications.
+
 
