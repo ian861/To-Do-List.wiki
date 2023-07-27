@@ -4,3 +4,4 @@ The application is trying to address the problems like lack of organization, tas
 The application will have functions like task creation, task organization, reminders and notifications.
 
 
+![flowchart](https://github.com/ian861/To-Do-List/blob/main/Flowcharts.png)
