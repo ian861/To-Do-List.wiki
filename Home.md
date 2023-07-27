@@ -13,3 +13,5 @@ The application will have functions like task creation, task organization, remin
 ![Flowchart](https://github.com/ian861/To-Do-List/blob/main/Flowchart.png)
 
 ![Use cases](https://github.com/ian861/To-Do-List/blob/main/Use%20cases.png)
+
+![Sequence diagrams](https://github.com/ian861/To-Do-List/blob/main/Sequence%20diagrams.png)
