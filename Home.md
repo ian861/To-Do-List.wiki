@@ -8,7 +8,7 @@ The application will have functions like task creation, task organization and no
 2.FLOWCHART
 ![flowchart](https://github.com/ian861/To-Do-List/blob/main/Flowchart.png)
 
-3.DFD
+3.DATA DRIVEN MODEL
 ![Data driven models (DFD's)](https://github.com/ian861/To-Do-List/blob/main/Data%20driven%20models%20(DFD's).png)
 
 4.BEHAVIORAL MODEL
