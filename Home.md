@@ -3,14 +3,3 @@ The application is trying to address the problems like lack of organization, tas
 The application will have functions like task creation, task organization and notifications. The app also have some risks and challenges that users encounters like Data Security and Privacy Concerns, Data Loss, Lack of Time Management Skills, Dependency on Technology etc.
 
 
-![Case Diagram](https://github.com/ian861/To-Do-List/blob/main/Flowcharts%20(1).png)
-
-![Behavioral model](https://github.com/ian861/To-Do-List/blob/main/Flowcharts%20(3).png)
-
-![Data driven models (DFD's)](https://github.com/ian861/To-Do-List/blob/main/Data%20driven%20models%20(DFD's).png)
-
-![Flowchart](https://github.com/ian861/To-Do-List/blob/main/Flowchart.png)
-
-![Use cases](https://github.com/ian861/To-Do-List/blob/main/Use%20cases.png)
-
-![Sequence diagrams](https://github.com/ian861/To-Do-List/blob/main/Sequence%20diagrams.png)
