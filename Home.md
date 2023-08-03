@@ -1,5 +1,5 @@
 A to-do list application is a software tool designed to help individuals or teams manage and organize their tasks, responsibilities, and projects. It serves as a digital version of a traditional to-do list, allowing users to create, track, prioritize, and complete tasks efficiently.
 The application is trying to address the problems like lack of organization, task overload, procrastination, time management and lack of focus.
-The application will have functions like task creation, task organization and notifications. The app also have some risks and challenges that users encounters like Data Security and Privacy Concerns, Data Loss, Lack of Time Management Skills, Dependency on Technology etc.
+The application will have functions like task creation, task organization and notifications. The app also have some risks and challenges that users encounters like Data Security and Privacy Concerns, Data Loss, Lack of Time Management Skills, Dependency on Technology.
 
-
+[[![Structural model](https://github.com/ian861/To-Do-List/blob/main/Structural%20model.png)]
