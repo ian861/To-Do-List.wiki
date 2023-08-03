@@ -15,5 +15,5 @@ The application will have functions like task creation, task organization and no
 ![Behavioral model](https://github.com/ian861/To-Do-List/blob/main/Behavioral%20model.png)
 
 5.CLASS DIAGRAM
-
+![Case Diagram](https://github.com/ian861/To-Do-List/blob/main/Class%20diagrams.png)
 6.SEQUENCE DIAGRAM
