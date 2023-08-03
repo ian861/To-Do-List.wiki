@@ -12,6 +12,7 @@ The application will have functions like task creation, task organization and no
 ![Data driven models (DFD's)](https://github.com/ian861/To-Do-List/blob/main/Data%20driven%20models%20(DFD's).png)
 
 4.BEHAVIORAL MODEL
+![Behavioral model](https://github.com/ian861/To-Do-List/blob/main/Behavioral%20model.png)
 
 5.CLASS DIAGRAM
 
